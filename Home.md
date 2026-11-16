@@ -1,7 +1,7 @@
 # Sopravvivi alla Sessione
 
 Gioco di ruolo in Java 25 sviluppato come progetto d'esame di **Metodologie di
-Programmazione** (UNICAM, A.A. 2025/26). Autore: Andrea Cazzato, matricola 127295.
+Programmazione** (UNICAM, A.A. 2026/27). Autore: Andrea Cazzato, matricola 127295.
 
 Lo studente deve superare una **sessione d'esami**. Ogni esame è uno scontro a turni in cui
 il "combattimento" consiste nel rispondere a domande vere sulla materia: le risposte
